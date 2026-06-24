@@ -1,0 +1,6 @@
+# Build output — NOT committed. When this plugin is installed via a
+# `github:owner/repo` source, Quartz clones it and runs `npm install` +
+# `npm run build` automatically, so dist/ is generated on the user's machine.
+dist/
+node_modules/
+*.tsbuildinfo
